@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LOCAL_METADATA="${XDG_DATA_HOME:-$HOME/.local/share}/cinnamon/applets/classic-menu@fredcw/metadata.json"
-GITHUB_METADATA="https://raw.githubusercontent.com/fredcw/classic-menu/refs/heads/main/classic-menu@fredcw/metadata.json"
+GITHUB_METADATA="https://raw.githubusercontent.com/fredcw/classic-menu/refs/heads/main/classic-menu%40fredcw/metadata.json"
 DOWNLOAD_URL="https://github.com/fredcw/classic-menu/archive/refs/heads/main.zip"
 TEMP_DIR="/tmp/classic-menu_update"
 TARGET_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/cinnamon/applets/classic-menu@fredcw"
