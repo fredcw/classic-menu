@@ -3,7 +3,7 @@
 LOCAL_METADATA="${XDG_DATA_HOME:-$HOME/.local/share}/cinnamon/applets/classic-menu@fredcw/metadata.json"
 GITHUB_METADATA="https://raw.githubusercontent.com/fredcw/classic-menu/refs/heads/main/classic-menu@fredcw/metadata.json"
 DOWNLOAD_URL="https://github.com/fredcw/classic-menu/archive/refs/heads/main.zip"
-TEMP_DIR="/tmp/cinnamenu_update"
+TEMP_DIR="/tmp/classic-menu_update"
 TARGET_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/cinnamon/applets/classic-menu@fredcw"
 
 # Extract version number from metadata.json
@@ -71,7 +71,7 @@ unzip -q "$TEMP_DIR/classic-menu.zip" -d "$TEMP_DIR"
 # Copy the files
 echo "Installing..."
 rm -rf "$TARGET_DIR"
-mv "$TEMP_DIR/classic-menu-main/Cinnamenu@json" "$TARGET_DIR"
+mv "$TEMP_DIR/classic-menu-main/classic-menu@fredcw" "$TARGET_DIR"
 
 # Cleanup
 rm -rf "$TEMP_DIR" "$REMOTE_METADATA"
