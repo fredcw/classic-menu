@@ -1,5 +1,12 @@
-This the the old cinnamon main menu prior to cinnamon 6.6
+![screenshot](screenshot.png)
 
-### Installation
+classic-menu
+============
+_Version: 1.2 (updated 26/12/26)_ (Fix accessibility)
 
-The easiest way to install an applet is to right click on the panel you want to add the applet to and select "Applets". Then go to the "Download" tab to download the applet and then add it to the panel on the "Manage" tab.
+classic-menu is a continuation of the old cinnamon main menu prior to cinnamon 6.6 for newer versions of Cinnamon.
+
+### To install or update:
+```
+curl -sSLf https://github.com/fredcw/classic-menu/raw/main/install.sh | bash
+```
